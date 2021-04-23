@@ -10,38 +10,16 @@
 
 ## 2. Hosting on Heroku
 
-## 3. Tasks
+## 3. Sketches
     
-* Logged in users can create new tasks.
-* Logged in users can edit and delete their own tasks.
+* Logged in users can create sketches.
+* Logged in users can edit and delete their own sketches.
 
-## 4. Lists
+## Profiles
 
-* Logged in users can view existing tasks and lists completed and pending.
-* Logged in users can edit and delete their own lists.
+* Display the sketches by a user
 
-## 5. Summary
-    
-* Logged in users can view number of tasks completed and remaining.
+## Search by tags
 
-## 6. Search
-    
-* Logged in users can search through their profile for keywords and view an updated list. 
-* Logged in users have the ability to search by includes and does not include.
 
-## 7. Production README
-    
-* Brief explanation of what the app is and does.
-* How to start development environment
-* Technologies used
-* Link to live site
-* Link to Wiki docs
-* Discussion of two features that show off the team's technical abilities
-* Discussion of both challenges faced and the way the team solved them
-* Code snippets to highlight the best code
 
-## 8. Bonus Features
-    
-* Logged in user can sort lists into "smart-lists" by query.
-* Subtasks (will research)?
-* Implement login page slides? 
