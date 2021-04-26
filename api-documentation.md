@@ -7,6 +7,6 @@
 * `POST /api/session` - Log in
 * `DELETE /api/session` - Log out
 
-## Sketches
+## Sketch Books
 
-* `Get /api
+* `Get /api/sketchBooks` - Get sketchbooks
