@@ -7,6 +7,10 @@
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
   * When I click the log in button in the navbar,
     * I can enter my username/email and password in a form and submit it.
+## Demo user
+* As an unregistered and unauthorized user, I want to be able sign in as a demo user without having to sign up.
+  * When I am on the sign up or log in modals,
+    * I can click a demo user button to log in and test the site's features.
 
 ***
 # Sketches
@@ -22,7 +26,11 @@
      * I can tag my sketch so it can be found. (at least 1)
      * I can draw out my sketch.
      * I can submit my sketch with a submit button.
-     
+## Flagging a sketch
+* As a logged in user, I want to hide bad sketches.
+  * When I click the flag button for a sketch in a sketch book,
+    * The sketch will be removed from my page
+    * That sketches' flag counter will increase, making it so it can't be seen when over a user's flag tolerance.
 
 ***
 # Sketch Books
