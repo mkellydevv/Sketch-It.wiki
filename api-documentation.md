@@ -22,5 +22,5 @@
 * `GET /api/sketches/:id` - Get a sketch
 * `POST /api/sketches` - Create a new sketch
 * `PUT /api/sketches/:id` - Update a sketch
-* `DELETE /api/sketches/:id - Delete a sketch
+* `DELETE /api/sketches/:id` - Delete a sketch
 
