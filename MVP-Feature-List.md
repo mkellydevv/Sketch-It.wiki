@@ -16,17 +16,17 @@
 * Sketches can be clicked on to display the sketchbook they are a part of.
 * Logged in users can create sketches.
 
-## Sketch Book (Threads)
+## 4. Sketch Book (Threads)
 
 * Displays the first sketch and the response sketches.
 * A response sketch is an edited version of one of the existing sketches in the sketchbook.
 
-## 4. Tags
+## 5. Tags
 
 * Each sketchbook will be associated with tags.
 * Users may search tags in a search bar that will then display the appropriate sketches on the front page.
 
-## 5. User Profiles
+## 6. User Profiles
 
 * Display the sketches created by a user.
 * Display artist info (number of sketches, tag categories they have submitted to).
