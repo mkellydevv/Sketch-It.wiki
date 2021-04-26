@@ -1,9 +1,13 @@
-## Users
+# Users
+## Sign up
+* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+  * When I click the sign up button in the navbar,
+    * I can enter my username, email, and password in a form and submit it.
 
 ***
-
+# Sketches
 ## Create a sketch
- * As a logged in user, I want to create a new sketch.
+* As a logged in user, I want to create a new sketch.
    * When I am creating the first sketch in a sketchbook,
      * I can press a button on the navbar to start a sketch.
      * I can tag (at least 1) my sketch so it can be found.
