@@ -7,21 +7,22 @@
 |-------------|-----------|-----------------------|
 | id          | integer | Primary Key, Not null |
 | username | varchar | Unique, Not null |
-| email | varchar | not null, unique |
-| hashPW | varchar | not null |
-| viewNSFW | bool | not null, default: false |
+| email | varchar | Unique, Not null |
+| hashPW | varchar | Not null |
+| viewNSFW | bool | Default: false, Not null |
+* `viewNSFW` will not be able to be true for this project. This along with a `sketches` flagged column will allow me to quickly hide bad actors.
 
 ## `sketches`
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
-| id          | integer | pk, not null |
-| userId | integer | fk, not null |
-| sketchBookId | integer | fk, not null |
-| responseId | integer | fk |
-| points | smallint[][][] | not null |
-| flagged | smallint | not null, default: 0 |
-| nsfw | bool | not null, default: false |
+| id          | integer | Primary Key, not null |
+| userId | integer | Foreign Key, not null |
+| sketchBookId | integer | Foreign Key, not null |
+| responseId | integer | Foreign Key |
+| points | smallint[][][] | Not null |
+| flagged | smallint | Default: 0, Not null |
+| nsfw | bool | Default: false, Not null |
 * `userId` references `users` table
 * `sketchBookId` references `sketchBooks` table
 * `responseId` references `sketches` table
@@ -30,22 +31,22 @@
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
-| id          | integer | pk, not null |
+| id          | integer | Primary Key, Not null |
 
 ## `tags`
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
-| id          | integer | pk, not null |
-| name | varchar | not null |
+| id          | integer | Primary Key, Not null |
+| name | varchar | Not null |
 
 ## `joinSketchBooksTags`
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
-| id          | integer | pk, not null |
-| sketchBookId | integer | fk, not null |
-| tagId        | integer | fk, not null |
+| id          | integer | Primary Key, Not null |
+| sketchBookId | integer | Foreign Key, Not null |
+| tagId        | integer | Foreign Key, Not null |
 * `sketchBookId` references `sketchBooks` table
 * `tagId` references `tagss` table
 
