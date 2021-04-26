@@ -20,13 +20,11 @@
 | id          | integer | Primary Key, Not null |
 | userId | integer | Foreign Key, Not null |
 | sketchBookId | integer | Foreign Key, Not null |
-| responseId | integer | Foreign Key |
 | points | smallint[][][] | Not null |
 | flagged | smallint | Default: 0, Not null |
 | nsfw | bool | Default: false, Not null |
 * `userId` references `users` table
 * `sketchBookId` references `sketchBooks` table
-* `responseId` references `sketches` table
 
 ## `sketchBooks`
 
@@ -50,6 +48,16 @@
 | tagId        | integer | Foreign Key, Not null |
 * `sketchId` references `sketches` table
 * `tagId` references `tagss` table
+
+## `joinSketches`
+
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer | Primary Key, Not null |
+| sourceId | integer | Foreign Key, Not null |
+| responseId | integer | Foreign Key, Not null |
+* `sourceId ` references `sketches` table
+* `responseId ` references `sketches` table
 
 
 
