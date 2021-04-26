@@ -22,6 +22,9 @@
 | points | smallint[][][] | not null |
 | flagged | smallint | not null, default: 0 |
 | nsfw | bool | not null, default: false |
+* `userId` references `users` table
+* `sketchBookId` references `sketchBooks` table
+* `responseId` references `sketches` table
 
 ## `sketchBooks`
 
@@ -29,15 +32,22 @@
 |-------------|-----------|-----------------------|
 | id          | integer | pk, not null |
 
-## `joinSketchBooksTags`
+## `tags`
 
-## `sketches`
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer | pk, not null |
+| name | varchar | not null |
+
+## `joinSketchBooksTags`
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer | pk, not null |
 | sketchBookId | integer | fk, not null |
 | tagId        | integer | fk, not null |
+* `sketchBookId` references `sketchBooks` table
+* `tagId` references `tagss` table
 
 
 
