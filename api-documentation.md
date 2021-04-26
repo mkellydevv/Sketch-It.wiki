@@ -10,3 +10,6 @@
 ## Sketch Books
 
 * `Get /api/sketchBooks` - Get sketchbooks
+
+## Tags
+* `GET /api/tags` - Get sketchbooks associated with tag (Queries: name)
