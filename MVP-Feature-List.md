@@ -24,7 +24,7 @@
 
 ## 5. Tags
 
-* Each sketchbook will be associated with tags.
+* Each sketch will be associated with tags.
 * Users may search tags in a search bar that will then display the appropriate sketchbooks on the front page.
 
 
