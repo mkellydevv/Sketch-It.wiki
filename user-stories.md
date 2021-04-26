@@ -3,6 +3,10 @@
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   * When I click the sign up button in the navbar,
     * I can enter my username, email, and password in a form and submit it.
+## Log in
+* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+  * When I click the log in button in the navbar,
+    * I can enter my username/email and password in a form and submit it.
 
 ***
 # Sketches
@@ -10,7 +14,7 @@
 * As a logged in user, I want to create a new sketch.
   * When I click the new sketch button on the navbar,
   * -or- When I click the respond button for a sketch in a sketch book,
-     * A modal pop ups where I can create my new sketch.
+     * I am redirected to a new sketch page.
      * I can tag my sketch so it can be found. (at least 1)
      * I can draw out my sketch.
      * I can submit my sketch with a submit button.
