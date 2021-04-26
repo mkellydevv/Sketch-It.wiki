@@ -28,7 +28,7 @@
 * Users may search tags in a search bar that will then display the appropriate sketchbooks on the front page.
 
 
-## 6. User Profiles
+## 6. User Profiles (Bonus)
 
 * Display the sketches created by a user.
 * Display artist info (number of sketches, tag categories they have submitted to).
