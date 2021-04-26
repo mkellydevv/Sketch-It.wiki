@@ -17,9 +17,9 @@
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
-| id          | integer | Primary Key, not null |
-| userId | integer | Foreign Key, not null |
-| sketchBookId | integer | Foreign Key, not null |
+| id          | integer | Primary Key, Not null |
+| userId | integer | Foreign Key, Not null |
+| sketchBookId | integer | Foreign Key, Not null |
 | responseId | integer | Foreign Key |
 | points | smallint[][][] | Not null |
 | flagged | smallint | Default: 0, Not null |
