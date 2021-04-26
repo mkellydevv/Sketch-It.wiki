@@ -5,8 +5,8 @@
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
-| id          | integer | pk, not null |
-| username | varchar | not null, unique |
+| id          | integer | Primary Key, Not null |
+| username | varchar | Unique, Not null |
 | email | varchar | not null, unique |
 | hashPW | varchar | not null |
 | viewNSFW | bool | not null, default: false |
