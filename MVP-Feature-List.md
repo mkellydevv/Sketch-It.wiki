@@ -26,6 +26,7 @@
 
 * Display the sketches created by a user.
 * Display artist info (number of sketches, tag categories they have submitted to).
+* Clicking a tag on a user profile will do a search of that user's sketches by tag name
 
 
 
