@@ -9,7 +9,9 @@
 
 ## Sketch Books
 
-* `Get /api/sketchBooks` - Get sketchbooks
+* `Get /api/sketchBooks` - Get all sketchbooks
+* `Get /api/sketchBooks/:id` - Get all the sketches from a particular sketchbook
 
 ## Tags
+
 * `GET /api/tags` - Get sketchbooks associated with tag (Queries: name)
