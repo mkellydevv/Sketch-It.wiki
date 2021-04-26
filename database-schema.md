@@ -41,14 +41,14 @@
 | id          | integer | Primary Key, Not null |
 | name | varchar | Not null |
 
-## `joinSketchBooksTags`
+## `joinSketchesTags`
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer | Primary Key, Not null |
-| sketchBookId | integer | Foreign Key, Not null |
+| sketchId | integer | Foreign Key, Not null |
 | tagId        | integer | Foreign Key, Not null |
-* `sketchBookId` references `sketchBooks` table
+* `sketchId` references `sketches` table
 * `tagId` references `tagss` table
 
 
