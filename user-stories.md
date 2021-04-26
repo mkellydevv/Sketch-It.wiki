@@ -6,7 +6,7 @@
 
 ***
 # Sketches
-## Create a sketch
+## Creating a sketch
 * As a logged in user, I want to create a new sketch.
    * When I am creating the first sketch in a sketchbook,
      * I can press a button on the navbar to start a sketch.
