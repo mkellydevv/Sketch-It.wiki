@@ -4,9 +4,8 @@
     
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like recalling their previously created tasks/lists).
-* Logged in users are directed to their profile page which displays their todo/completed tasks.
-* Logged out users are directed to the login/demo page.
+* Users can't use certain features without logging in (like recalling their previously created sketches).
+* Logged out users are directed to the front page.
 
 ## 2. Hosting on Heroku
 
@@ -19,7 +18,10 @@
 
 * Display the sketches by a user
 
-## Search by tags
+## Tags
+
+* Each Sketch will be associated with tags
+* Users may search tags in a search bar that will then display the appropriate sketches on the front page.
 
 
 
