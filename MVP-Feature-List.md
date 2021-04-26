@@ -9,17 +9,21 @@
 
 ## 2. Hosting on Heroku
 
-## 3. Sketches
+## 3. Sketches (Posts)
 
 * Users are directed to a front page that displays the most recent uploaded sketches minified in a grid.
-* Sketches can be clicked on to display them at full size in a modal, with their tag info and artist.
+* When a sketch is created, it is either the first sketch of a sketchbook, or a response sketch in a sketchbook.
+* Sketches can be clicked on to display the sketchbook they are a part of.
 * Logged in users can create sketches.
-* Logged in users can edit their sketches.
-* Logged in users can delete their sketches.
+
+## Sketch Book (Threads)
+
+* Displays the first sketch and the response sketches.
+* A response sketch is an edited version of one of the existing sketches in the sketchbook.
 
 ## 4. Tags
 
-* Each Sketch will be associated with tags.
+* Each sketchbook will be associated with tags.
 * Users may search tags in a search bar that will then display the appropriate sketches on the front page.
 
 ## 5. User Profiles
