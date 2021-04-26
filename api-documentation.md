@@ -11,7 +11,9 @@
 
 * `Get /api/sketchBooks` - Get all sketchbooks
 * `Get /api/sketchBooks/:id` - Get all the sketches from a particular sketchbook
+* `GET /api/sketchBooks?tagName` - Get all sketchbooks associated with a tag (Queries: name)
 
-## Tags
+## Sketches
 
-* `GET /api/tags` - Get sketchbooks associated with tag (Queries: name)
+* `GET /api/sketches/:id` - Get a particular sketch
+* `POST /api/sketches` - Create a new sketch
