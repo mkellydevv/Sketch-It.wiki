@@ -1,6 +1,6 @@
 # Welcome to the Project-2 wiki!
 
-Project 2, a [google.com] clone, is a website for users to sketch things.
+Project 2, a [drooodle.com] clone, is a website for users to sketch things.
 
 
 ## [Feature List]
