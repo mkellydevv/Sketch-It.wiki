@@ -10,6 +10,7 @@
 | email | varchar | Unique, Not null |
 | hashPW | varchar | Not null |
 | viewNSFW | bool | Default: false, Not null |
+| flagTolerance | smallint | Default: 1, Not null|
 * `viewNSFW` will not be able to be true for this project. This along with the `sketches` flagged column will allow me to quickly hide bad actors.
 
 ## `sketches`
