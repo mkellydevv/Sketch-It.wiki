@@ -10,6 +10,10 @@
 
 ***
 # Sketches
+## Viewing sketches
+* As any user, I want to view sketches in a sketch book.
+  * When I have clicked on a sketch book,
+    * I should be redirected to a page for that sketch book which displays all the sketches it has.
 ## Creating a sketch
 * As a logged in user, I want to create a new sketch.
   * When I click the new sketch button on the navbar,
