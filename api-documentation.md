@@ -19,7 +19,7 @@
 
 * `GET /api/sketches` - Get all sketches
 * `GET /api/sketches?tagName` - Get all sketches associated with a tagName
-* `GET /api/sketches/:id` - Get a sketch
+* `GET /api/sketches/:id` - Get a sketch by id
 * `POST /api/sketches` - Create a new sketch
 * `PUT /api/sketches/:id` - Update a sketch
 * `DELETE /api/sketches/:id` - Delete a sketch
