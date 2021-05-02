@@ -9,6 +9,8 @@
 
 ## Feature 2. Hosting on Heroku
 
+* The website will be live and available for testing.
+
 ## MVP 1. Sketches 
 
 * Logged in users can create sketches.
