@@ -1,6 +1,6 @@
-# Welcome to the Project-2 wiki!
+# Welcome to the Sketch It wiki!
 
-Project 2, a [drooodle.com] clone, is a website for users to sketch things.
+Sketch It, a [drooodle.com]( clone, is a website for users to sketch things.
 
 
 ## [Feature List]
