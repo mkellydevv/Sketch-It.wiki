@@ -1,7 +1,8 @@
 # Welcome to the Sketch It wiki!
 
-Sketch It, a [Droodle.com](https://drooodle.com) clone, is a website for users to sketch things.
+Live Site: [Sketch It](https://sketch-it-99.herokuapp.com/)
 
+Sketch It is a [Droodle.com](https://drooodle.com) clone, where users can create sketches and respond to other sketches.
 
 ## [Feature List]
 
